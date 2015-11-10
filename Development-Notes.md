@@ -21,6 +21,9 @@ Besides, note that parser should never waste too much time of mine.
 
 ## Type Checker
 Features to add:
+
 1. (Multiparameter) type class.
 2. Associated types using (limited?) type families.
 3. Arbitrary rank type inference.
+
+How to handle higher-kinder types?
