@@ -7,7 +7,7 @@ Currently the parser is tested with a hand-written unit test. It has the followi
 2. I have not tested invalid inputs.
 3. No consideration of error messages.
 
-One potential improvement is to rewrite part of this parser into a bidirectional parser-pretty printer. How to implement this bijective “function” (maybe not a function, since it is more likely composed of “Parser [Token] Program” and “-> Program [Token]”) remains a big question. Maybe I should try to use a free monad to encode a CFG-like grammar and write different interpreters for each task.
+One potential improvement is to rewrite part of this parser into a bidirectional parser-pretty printer. How to implement this bijective “function” (maybe not a function, since it is more likely composed of ``Parser [Token] Program`` and ``(->) Program [Token]``) remains a big question. Maybe I should try to use a free monad to encode a CFG-like grammar and write different interpreters for each task.
 
 Besides, note that parser should never waste too much time of mine.
 
