@@ -11,12 +11,16 @@ One potential improvement is to rewrite part of this parser into a bidirectional
 
 Besides, note that parser should never waste too much time of mine.
 
-## Post Parsing Processing
-Known processing after parsing:
-
-1. Construct an information table, for type annotations, type declarations, associativity and precedency declarations, et cetera.
-2. Resolve expressions with operators.
+## A multi-pass compiler:
+1. Lexing.
+2. Convert to CFG with semicolon/brace insertion.
+3. Adjust expressions with operators.
+4. Dependency analysis, grouping for further typing.
+5. Typing and generating a core language.
+6. I don’t know.
 
 ## Type Checker
-
-Do we need to do dependency analysis before type checks the program? If not, when should we generalize a top level definition? It seems that most literatures out there only concerns ``let`` with single binding, which may or may not cause a problem. Still, the order matters: in ``let ... in`` variables in environments are already type-checked before the compiler infer types for the expression after ``in``.
+Features to add:
+1. (Multiparameter) type class.
+2. Associated types using (limited?) type families.
+3. Arbitrary rank type inference.
